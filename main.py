@@ -1,6 +1,7 @@
 
 
 from playwright.sync_api import sync_playwright
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
